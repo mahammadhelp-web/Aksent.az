@@ -1,0 +1,260 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #000000;
+  --font-inter: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.container {
+  max-width: 1600px;
+}
+
+/* Typography utility classes - Mobile First Approach */
+@layer components {
+
+  /* H1 Huge: S 64, M 120, L 180 */
+  .text-h1-huge {
+    font-size: 64px;
+    line-height: 1.1;
+  }
+
+  @media (min-width: 768px) {
+    .text-h1-huge {
+      font-size: 120px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .text-h1-huge {
+      font-size: 180px;
+    }
+  }
+
+  /* H1: S 24, M 54, L 72 */
+  .text-h1 {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 768px) {
+    .text-h1 {
+      font-size: 54px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .text-h1 {
+      font-size: 72px;
+    }
+  }
+
+  /* H1 Medium (stats, etc) */
+  .text-h1-md {
+    font-size: 32px;
+    line-height: 1.1;
+  }
+
+  @media (min-width: 768px) {
+    .text-h1-md {
+      font-size: 56px;
+    }
+  }
+
+  /* H2: S 20, M 42, L 58 */
+  .text-h2 {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 768px) {
+    .text-h2 {
+      font-size: 42px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .text-h2 {
+      font-size: 58px;
+    }
+  }
+
+  /* H2 Medium */
+  .text-h2-md {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 768px) {
+    .text-h2-md {
+      font-size: 48px;
+    }
+  }
+
+  /* H3: S 18, M 32, L 46 */
+  .text-h3 {
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 768px) {
+    .text-h3 {
+      font-size: 32px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .text-h3 {
+      font-size: 46px;
+    }
+  }
+
+  /* H3 Medium */
+  .text-h3-md {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 768px) {
+    .text-h3-md {
+      font-size: 28px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .text-h3-md {
+      font-size: 36px;
+    }
+  }
+
+  /* H4: S 16, M 24, L 34 */
+  .text-h4 {
+    font-size: 16px;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 1024px) {
+    .text-h4 {
+      font-size: 34px;
+    }
+  }
+
+  /* H5: S 20, M 26, L 26 */
+  .text-h5 {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 768px) {
+    .text-h5 {
+      font-size: 26px;
+    }
+  }
+
+  /* H6: S 18, M 18, L 20 */
+  .text-h6 {
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 1024px) {
+    .text-h6 {
+      font-size: 20px;
+    }
+  }
+
+  /* Paragraph Large: S 18, L 20 */
+  .text-p-large {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  @media (min-width: 1024px) {
+    .text-p-large {
+      font-size: 20px;
+    }
+  }
+
+  /* Paragraph Large Small (between p-med and p-large) */
+  .text-p-large-sm {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  /* Paragraph Medium: S 16, L 16 */
+  .text-p-med {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /* Paragraph Regular */
+  .text-p-reg {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /* Tagline: S 14, L 16 */
+  .text-tagline {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  @media (min-width: 1024px) {
+    .text-tagline {
+      font-size: 16px;
+    }
+  }
+
+  /* Paragraph Small */
+  .text-p-small {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Paragraph XTiny */
+  .text-p-xtiny {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  /* Paragraph Tiny */
+  .text-p-tiny {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  /* Navlink */
+  .text-navlink {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /* Button */
+  .text-button {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Copy Link */
+  .text-copy-link {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
